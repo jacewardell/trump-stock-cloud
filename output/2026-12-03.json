@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-03",
+  "handle": "realDonaldTrump",
+  "post_count": 5,
+  "companies": [
+    {
+      "symbol": "NVDA",
+      "name": "Nvidia",
+      "count": 1,
+      "indices": [
+        "nasdaq100",
+        "sp500"
+      ],
+      "posts": [
+        {
+          "url": "https://truthsocial.com/@realDonaldTrump/117723302346950955",
+          "created_at": "2026-12-03T16:23:58.252000+00:00",
+          "excerpt": "Elizabeth \"Pocahontas\" Warren, who spent her life defrauding Educational Institutions and the Federal Government by saying that she was of Indian Heritage (A NOW PROVEN LIE!), and getting Education an\u2026"
+        }
+      ]
+    }
+  ]
+}
