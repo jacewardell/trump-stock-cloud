@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-08",
+  "handle": "realDonaldTrump",
+  "post_count": 12,
+  "companies": [
+    {
+      "symbol": "NVDA",
+      "name": "Nvidia",
+      "count": 1,
+      "indices": [
+        "nasdaq100",
+        "sp500"
+      ],
+      "posts": [
+        {
+          "url": "https://truthsocial.com/@realDonaldTrump/117750459401151560",
+          "created_at": "2026-12-08T11:30:22.014000+00:00",
+          "excerpt": "Great to see Senator Ted Cruz pushing back on Senators who are doing such damage to \"a Transformational Company, Nvidia. We are in a race for Super intelligence, and Nvidia is (was!) perhaps the most\u2026"
+        }
+      ]
+    }
+  ]
+}

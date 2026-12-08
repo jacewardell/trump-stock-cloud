@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T16:15:04-05:00",
+  "updated": "2026-12-08T16:15:18-05:00",
   "handle": "realDonaldTrump",
   "days": [
     {
@@ -1260,6 +1260,17 @@
       "date": "2026-12-07",
       "post_count": 20,
       "companies": []
+    },
+    {
+      "date": "2026-12-08",
+      "post_count": 12,
+      "companies": [
+        {
+          "symbol": "NVDA",
+          "name": "Nvidia",
+          "count": 1
+        }
+      ]
     }
   ]
 }
