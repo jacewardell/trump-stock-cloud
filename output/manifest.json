@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T16:15:07-05:00",
+  "updated": "2026-12-16T16:15:07-05:00",
   "handle": "realDonaldTrump",
   "days": [
     {
@@ -1304,6 +1304,11 @@
     },
     {
       "date": "2026-12-15",
+      "post_count": 0,
+      "companies": []
+    },
+    {
+      "date": "2026-12-16",
       "post_count": 0,
       "companies": []
     }
