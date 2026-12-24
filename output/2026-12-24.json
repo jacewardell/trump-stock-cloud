@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-24",
+  "handle": "realDonaldTrump",
+  "post_count": 4,
+  "companies": [
+    {
+      "symbol": "BA",
+      "name": "Boeing",
+      "count": 1,
+      "indices": [
+        "sp500"
+      ],
+      "posts": [
+        {
+          "url": "https://truthsocial.com/@realDonaldTrump/117838297741606497",
+          "created_at": "2026-12-23T23:48:48.723000+00:00",
+          "excerpt": "Thank you for buying Boeing \u2014 A Great American Company! President DONALD J. TRUMP"
+        }
+      ]
+    }
+  ]
+}
